@@ -1,0 +1,12 @@
+# build artifacts
+bin/
+build/
+*.o
+*.obj
+*.exe
+
+# editor noise
+.vscode/
+.idea/
+*.swp
+.DS_Store
